@@ -1,0 +1,15 @@
+[[config_file]]
+name = "config.nu"
+target = "~\\AppData\\Roaming\\nushell\\config.nu"
+
+[[config_file]]
+name = "alacritty"
+target = "~\\AppData\\Roaming\\alacritty"
+
+[[config_file]]
+name = "helix"
+target = "~\\AppData\\Roaming\\helix"
+
+[[config_file]]
+name = "starship"
+target = "~\\AppData\\Roaming\\starship"

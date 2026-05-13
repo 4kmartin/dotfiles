@@ -1,0 +1,22 @@
+[general]
+working_directory = "C:\\Users\\anthany.martin"
+import = [
+  "C:\\Users\\anthany.martin\\AppData\\Roaming\\alacritty\\themes\\themes\\tokyo_night.toml"
+]
+
+[window]
+opacity = 0.8
+blur = true
+title = "Terminal"
+dynamic_title = false
+
+[terminal]
+shell = "nu"
+
+[font.normal]
+family = "JetBrainsMono NFM"
+style = "Regular"
+
+[window.dimensions]
+columns = 160
+lines = 40

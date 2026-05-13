@@ -1,0 +1,23 @@
+[[language]]
+name = "dart"
+
+[language.debugger]
+name = "DART DAP"
+command = "flutter"
+args = [ "debug_adapter"]
+transport = "stdio"
+
+[[language.debugger.templates]]
+name = "launch"
+request = "launch"
+completion = [ { name = "entrypoint", completion = "filename", default = "lib/main.dart" } ]
+args = { program = "{0}" }
+
+[language.formatter]
+command = "dart"
+args = ["format", "-l", "120"]
+
+
+[[language]]
+name = "markdown"
+soft-wrap.enable = true
