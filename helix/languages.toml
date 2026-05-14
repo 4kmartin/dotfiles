@@ -21,3 +21,13 @@ args = ["format", "-l", "120"]
 [[language]]
 name = "markdown"
 soft-wrap.enable = true
+
+[[language]]
+name = "yaml"
+language-servers = ["rlsp-yaml"]
+
+[language-server.rlsp-yaml]
+command = "rlsp-yaml"
+
+[language-server.rlsp-yaml.config]
+schemaStore = true
