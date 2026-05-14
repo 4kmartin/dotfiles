@@ -154,6 +154,10 @@ function Install-TomlLsp {
     cargo install taplo-cli --locked
 }
 
+function Install-YamlLsp {
+    cargo install rlsp-yaml
+}
+
 
 function Setup-ProgramingStack {
     Install-Git
@@ -180,6 +184,7 @@ function Setup-Ide {
     Install-Yara
     Install-MarkdownLsp
     install-TomlLsp
+    Install-YamlLsp
 }
 
 function Setup-OtherTools {
