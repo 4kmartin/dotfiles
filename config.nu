@@ -105,3 +105,17 @@ def begining [ substring : string]: string -> bool {
   let beg =  $in | split chars | slice 0..($len);
   return ($substring == $beg)
 }
+
+# return a sha256 of a given file
+def "hash file" [file_path?: string]: string -> string {
+  mut file = ""
+  if $file_path != null {
+    $file = $file_path
+  } else if $in != null {
+    $file = $in
+  } else {
+    echo "please specify the file path"
+    exit 1
+  }
+  certutil -hashfile $file
+}
