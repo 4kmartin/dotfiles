@@ -3,6 +3,10 @@ name = "config.nu"
 target = "~\\AppData\\Roaming\\nushell\\config.nu"
 
 [[config_file]]
+name = "env.nu"
+target = "~\\AppData\\Roaming\\nushell\\env.nu"
+
+[[config_file]]
 name = "alacritty"
 target = "~\\AppData\\Roaming\\alacritty"
 

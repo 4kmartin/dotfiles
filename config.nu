@@ -119,3 +119,5 @@ def "hash file" [file_path?: string]: string -> string {
   }
   certutil -hashfile $file
 }
+
+source ~\AppData\Roaming\zoxide.nu
