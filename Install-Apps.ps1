@@ -20,6 +20,12 @@ function Get-CpuArchitechture {
     return "x86_64"
 }
 
+function Update-Path ( $newpath ) {
+    $old = [Environment]::GetEnvironmentVariable("Path", "User")
+    $new = "$old;$newpath"
+    [Environment]::SetEnvironmentVariable("Path", $new, "User")
+}
+
 function Install-CppBuildTools {
     winget install --id Microsoft.VisualStudio.2022.Community --source winget --force --override "--add Microsoft.VisualStudio.Component.VC.Tools.x86.x64 --add Microsoft.VisualStudio.Component.VC.Tools.ARM64 --add Microsoft.VisualStudio.Component.Windows11SDK.22621 --addProductLang En-us --quiet --wait" --silent --accept-package-agreements --accept-source-agreements
     winget install --id Microsoft.WindowsSDK --silent --accept-package-agreements --accept-source-agreements
@@ -47,6 +53,7 @@ function Install-Scoop {
 
 function Install-LLVM {
     winget install --id LLVM.LLVM --silent --accept-package-agreements --accept-source-agreements
+    Update-Path "C:\Program Files\LLVM\bin"
 }
 
 function Install-7zip {
