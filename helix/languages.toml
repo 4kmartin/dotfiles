@@ -31,3 +31,30 @@ command = "rlsp-yaml"
 
 [language-server.rlsp-yaml.config]
 schemaStore = true
+
+[[language]]
+name = "powershell"
+language-servers = ["powershell-es"]
+file-types = ["ps1", "pms1", "psd1", "ps1-malz"]
+comment-token = "#"
+indent = { tab-width = 4, unit = "" }
+
+[language-server.powershell-es]
+command = "pwsh"
+args = [
+  "-NoLogo",
+  "-NoProfile",
+  "-Command",
+  "C:\\tools\\powershell-es\\PowerShellEditorServices\\Start-EditorServices.ps1 -BundledModulesPath C:\\tools\\powershell-es\\ -LogPath C:\\tools\\powershell-es\\logs.txt -SessionDetailsPath C:\\tools\\powershell-es\\session.json -FeatureFlags @() -HostName 'Helix' -HostProfileId 'Helix' -HostVersion '1.0.0' -AdditionalModules @() -Stdio"
+]
+
+
+[[language]]
+name = "rust"
+auto-format = true
+
+[language-server.rust-analyzer.config]
+check = { command = "clippy"}
+cargo = { allFeatures = true, loadOutDirsFromCheck = true }
+inlayHints = {bindingModeHints.enable = true, closingBraceHints.minLines = 25}
+procMacro = true

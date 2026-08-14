@@ -2,6 +2,7 @@ theme = "tokyonight"
 
 [editor]
 mouse = false
+lsp.display-inlay-hints = true
 
 [editor.cursor-shape]
 insert = "bar"
@@ -10,3 +11,4 @@ select = "underline"
 
 [editor.file-picker]
 hidden = false
+
