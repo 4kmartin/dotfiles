@@ -121,6 +121,10 @@ function Install-NerdFonts {
     winget install --silent --accept-package-agreements --accept-source-agreements --id DEVCOM.JetBrainsMonoNerdFont
 }
 
+function install-Clink {
+    winget install --id chrisant996.Clink -e
+}
+
 function Install-PowerToys {
     winget install --silent --accept-package-agreements --accept-source-agreements --id Microsoft.PowerToys
 }
@@ -213,8 +217,4 @@ function Install-All {
     Setup-ProgrammingStack
     Setup-Terminal
     Setup-Ide
-}
-
-if ($MyInvokation.InvocationName -ne '.') {
-    Install-All
 }
