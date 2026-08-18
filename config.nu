@@ -5,8 +5,6 @@ $env.TRANSIENT_PROMPT_COMMAND = "❯"
 mkdir ($nu.data-dir | path join "vendor/autoload")
 starship init nu | save -f ($nu.data-dir | path join "vendor/autoload/starship.nu")
 
-use std/util "path add"
-path add ($env.CARGO_HOME | path join "bin")
 
 # Windows Specific configuration and functions
 if ($nu.os-info.name == "windows") {
@@ -112,6 +110,8 @@ if ($nu.os-info.name == "windows") {
     let config_path = "~/.config/helix/config.toml"
     nu -c $"($env.config.buffer_editor) ($config_path)"
   }
+use std/util "path add"
+path add ($env.CARGO_HOME | path join "bin")
 
 }
 
